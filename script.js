@@ -4,7 +4,7 @@
 // ------------------------------------
 
 // تاريخ نهاية المشروع المتوقعة
-const PROJECT_END_DATE = new Date("2026-12-10T00:00:00+03:00");
+const PROJECT_END_DATE = new Date("2026-12-20T00:00:00+03:00");
 
 function updateCountdown() {
   const now = new Date();

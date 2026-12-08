@@ -63,7 +63,7 @@ function setProgress(percent) {
 }
 
 // نسبة الإنجاز الحالية
-setProgress(84);
+setProgress(94);
 
 // ------------------------------------
 // 3. الصور المتحركة - Images carousel
